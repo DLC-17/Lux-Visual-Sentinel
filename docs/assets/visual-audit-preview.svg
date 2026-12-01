@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative Lux Visual Sentinel workflow preview</title>
+  <desc id="desc">A sample browser page is reviewed and a sample audit summary appears in a text editor. This is an illustration, not a captured agent run.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f7ff"/>
+      <stop offset="1" stop-color="#eaf0f8"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f7cff"/>
+      <stop offset="1" stop-color="#7257e8"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#1c3154" flood-opacity=".12"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="620" rx="28" fill="url(#bg)"/>
+  <circle cx="1080" cy="95" r="115" fill="#dce6ff" opacity=".55"/>
+  <circle cx="90" cy="560" r="130" fill="#e0eaff" opacity=".7"/>
+
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+    <rect x="48" y="38" width="38" height="38" rx="12" fill="url(#blue)"/>
+    <path d="M67 46 78 50v9c0 8-5 13-11 16-6-3-11-8-11-16v-9l11-4Z" fill="none" stroke="#fff" stroke-width="2"/>
+    <path d="m62 59 4 4 7-8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="98" y="57" fill="#18263d" font-size="20" font-weight="750">LUX VISUAL SENTINEL</text>
+    <text x="98" y="78" fill="#6c7b91" font-size="12" letter-spacing="1.5">ILLUSTRATIVE WORKFLOW PREVIEW · NOT A LIVE CAPTURE</text>
+
+    <g filter="url(#shadow)">
+      <rect x="52" y="119" width="525" height="428" rx="17" fill="#fff"/>
+      <rect x="52" y="119" width="525" height="49" rx="17" fill="#f8faff"/>
+      <path d="M52 151v17h525v-17" fill="#f8faff"/>
+      <circle cx="78" cy="143" r="5" fill="#ff7d7d"/>
+      <circle cx="96" cy="143" r="5" fill="#ffc967"/>
+      <circle cx="114" cy="143" r="5" fill="#63c99a"/>
+      <rect x="151" y="132" width="274" height="23" rx="11.5" fill="#edf1f8"/>
+      <circle cx="166" cy="143.5" r="4" fill="#91a0b8"/>
+      <text x="178" y="147.5" fill="#738198" font-size="11">example.test</text>
+      <rect x="439" y="132" width="113" height="23" rx="11.5" fill="#eef2fa"/>
+      <text x="456" y="147.5" fill="#738198" font-size="10">Sample page</text>
+
+      <rect x="77" y="192" width="475" height="75" rx="12" fill="#f3f6fc"/>
+      <rect x="96" y="209" width="32" height="32" rx="10" fill="#e1e8ff"/>
+      <path d="M106 225h12m-6-6v12" stroke="#617af1" stroke-width="2" stroke-linecap="round"/>
+      <rect x="143" y="207" width="155" height="10" rx="5" fill="#c7d1e1"/>
+      <rect x="143" y="227" width="238" height="8" rx="4" fill="#e0e6f0"/>
+      <rect x="143" y="243" width="190" height="8" rx="4" fill="#e0e6f0"/>
+      <text x="79" y="296" fill="#738198" font-size="11" font-weight="650" letter-spacing="1.2">VISIBLE PAGE CONTENT</text>
+      <rect x="77" y="309" width="475" height="83" rx="12" fill="#fff9ed" stroke="#f2dfb6"/>
+      <circle cx="101" cy="350" r="13" fill="#fff0d2"/>
+      <path d="M101 343v9m0 5v.5" stroke="#c58a25" stroke-width="2.2" stroke-linecap="round"/>
+      <text x="125" y="341" fill="#473a24" font-size="14" font-weight="700">Unexpected urgency prompt</text>
+      <text x="125" y="361" fill="#817052" font-size="12">Example indicator for review — verify independently.</text>
+      <rect x="77" y="411" width="220" height="8" rx="4" fill="#e2e8f1"/>
+      <rect x="77" y="429" width="316" height="8" rx="4" fill="#e2e8f1"/>
+      <rect x="77" y="447" width="271" height="8" rx="4" fill="#e2e8f1"/>
+      <rect x="77" y="486" width="142" height="33" rx="9" fill="#f2f5fb"/>
+      <text x="98" y="507" fill="#687891" font-size="11" font-weight="650">PAGE EXAMPLE</text>
+    </g>
+
+    <g>
+      <path d="M601 327h38" fill="none" stroke="#8798b6" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="m630 319 10 8-10 8" fill="none" stroke="#8798b6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="589" y="278" width="83" height="25" rx="12.5" fill="#e7edff"/>
+      <text x="601" y="294.5" fill="#566ed0" font-size="9" font-weight="700" letter-spacing=".7">AI-ASSISTED</text>
+    </g>
+
+    <g filter="url(#shadow)">
+      <rect x="688" y="119" width="460" height="428" rx="17" fill="#fff"/>
+      <rect x="688" y="119" width="460" height="49" rx="17" fill="#f8faff"/>
+      <path d="M688 151v17h460v-17" fill="#f8faff"/>
+      <rect x="713" y="135" width="17" height="17" rx="4" fill="#dfe7f7"/>
+      <path d="M718 141h8m-8 4h8" stroke="#7183a0" stroke-width="1.5" stroke-linecap="round"/>
+      <text x="740" y="147" fill="#485974" font-size="12" font-weight="650">Security_Scan_Results.txt</text>
+      <circle cx="1118" cy="143" r="3" fill="#a5b0c2"/>
+      <circle cx="1107" cy="143" r="3" fill="#a5b0c2"/>
+      <circle cx="1096" cy="143" r="3" fill="#a5b0c2"/>
+
+      <text x="719" y="207" fill="#26344b" font-size="17" font-weight="750" letter-spacing=".3">SECURITY AUDIT REPORT</text>
+      <text x="719" y="231" fill="#8b98aa" font-size="11">Illustrative sample · not a real scan result</text>
+      <rect x="719" y="251" width="139" height="30" rx="15" fill="#fff1d8"/>
+      <circle cx="736" cy="266" r="4" fill="#d99a31"/>
+      <text x="748" y="270" fill="#93651d" font-size="10" font-weight="750" letter-spacing=".6">REVIEW NEEDED</text>
+
+      <text x="719" y="317" fill="#687891" font-size="10" font-weight="700" letter-spacing="1">SAMPLE OBSERVATION</text>
+      <text x="719" y="342" fill="#34435b" font-size="13">An urgency prompt is visible on the page.</text>
+      <text x="719" y="364" fill="#718097" font-size="12">This alone does not establish that a site is unsafe.</text>
+      <line x1="719" y1="390" x2="1117" y2="390" stroke="#e9edf4"/>
+      <text x="719" y="419" fill="#687891" font-size="10" font-weight="700" letter-spacing="1">SUGGESTED NEXT STEP</text>
+      <text x="719" y="444" fill="#34435b" font-size="13">Check the address and verify the request</text>
+      <text x="719" y="465" fill="#34435b" font-size="13">through a trusted, independent source.</text>
+      <rect x="719" y="490" width="398" height="1" fill="#e9edf4"/>
+      <circle cx="726" cy="516" r="4" fill="#7891ed"/>
+      <text x="738" y="520" fill="#7e8ba1" font-size="10">User reviews findings before taking action</text>
+    </g>
+
+    <text x="52" y="582" fill="#8491a5" font-size="11">Example content is illustrative. Actual findings depend on the visible screen and model output.</text>
+  </g>
+</svg>
